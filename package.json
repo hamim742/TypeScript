@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "ts-node-dev --respawn --transpile-only ./Module-03/3.9.ts"
+    "dev": "node init && ts-node-dev --respawn --transpile-only ./Module-03/3.9.ts"
   },
   "repository": {
     "type": "git",
@@ -20,6 +20,8 @@
   },
   "homepage": "https://github.com/HamimBhai742/TypeScript#readme",
   "devDependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "ts-node-dev": "^2.0.0"
   }
 }
